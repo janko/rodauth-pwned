@@ -3,4 +3,4 @@ source "https://rubygems.org"
 gemspec
 
 gem "sqlite3"
-gem "rake", "~> 12.0"
+gem "rake", "~> 13.0"
